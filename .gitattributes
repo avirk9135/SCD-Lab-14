@@ -1,0 +1,2 @@
+# test_open_closed.py hashes file contents, so line endings must be the same everywhere.
+* text=auto eol=lf
