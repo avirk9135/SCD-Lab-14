@@ -1,0 +1,13 @@
+{
+  "main.py": "7665bb21370051134f722becec5241da28788cc3182d1ccc918005f397377cfc",
+  "notifications/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "notifications/channel.py": "ccf4b8edf2e877227b943c3e48c00662941aa70b391fe08ce4752eeb74189d63",
+  "notifications/channels/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "notifications/channels/email_channel.py": "f6ff581fa46f300787da0d90d3aed394eb5129606bb826304f5823bc2cf2dfae",
+  "notifications/channels/push_channel.py": "cad6d418486d27345ed92361b555c1cfa9aa554b9e40a5c0d0b5e7d1c7d4f18d",
+  "notifications/channels/sms_channel.py": "fc308915a216934e1565c828908111be0bb0cfe7b0d2d61516aaf74913f851f6",
+  "notifications/channels/whatsapp_channel.py": "068692b94ee2a0c3cee1fdceaf5b415cea9860c9f92cdd6d5e95c5a6c8c8e3a4",
+  "notifications/dispatcher.py": "eb274e8d155eec0deb47af942321b506ee0cdfb5f158ecfdc0969126df4ccd82",
+  "notifications/notification.py": "2de7e6981d5ffbeffaacceb1379097af565777eb6df435538ca31884b0daa28e",
+  "notifications/registry.py": "a8de65fd8be689cc66e2701ea33100d04111c50b8a700bdb4527bc07f45480e1"
+}
